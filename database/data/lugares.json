@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "slug": "volcan-de-santa-ana",
+    "titulo": "Volcán de Santa Ana (Ilamatepec)",
+    "departamento": "Santa Ana",
+    "categoria": "Volcanes y Naturaleza",
+    "precio_nacional": "$3.00 (entrada + guía local aproximado)",
+    "precio_extranjero": "$6.00 (entrada + guía local aproximado)",
+    "horario": "Lunes a domingo, 8:00 a. m. - 11:00 a. m. (hora de ascenso)",
+    "ubicacion": "Parque Nacional Los Volcanes, Cerro Verde",
+    "descripcion": "Es el volcán más alto de El Salvador (2,381 m s. n. m.). Su caminata ofrece vistas panorámicas del Lago de Coatepeque y culmina en un cráter con una laguna sulfurosa color turquesa.",
+    "actividades": [
+      "Senderismo guiado al cráter",
+      "Fotografía panorámica",
+      "Avistamiento de flora de bosque nuboso"
+    ],
+    "recomendacion": "Llevar calzado con buen agarre, agua, bloqueador solar y cortavientos."
+  },
+  {
+    "id": 2,
+    "slug": "playa-el-tunco",
+    "titulo": "Playa El Tunco",
+    "departamento": "La Libertad",
+    "categoria": "Playas y Surf",
+    "precio_nacional": "Acceso libre (estacionamiento desde $3.00)",
+    "precio_extranjero": "Acceso libre (clases de surf desde $25.00)",
+    "horario": "Abierto las 24 horas",
+    "ubicacion": "Kilómetro 42, Carretera del Litoral, Tamanique",
+    "descripcion": "Destino icónico de Surf City famoso por su formación rocosa frente al mar, olas de clase mundial, atardeceres espectaculares y una vibrante oferta gastronómica.",
+    "actividades": [
+      "Surf y alquiler de tablas",
+      "Gastronomía costera y mariscos",
+      "Atardeceres en la playa"
+    ],
+    "recomendacion": "Visitar al atardecer y consultar el horario de mareas antes de surfear."
+  },
+  {
+    "id": 3,
+    "slug": "concepcion-de-ataco",
+    "titulo": "Concepción de Ataco (Ruta de las Flores)",
+    "departamento": "Ahuachapán",
+    "categoria": "Pueblos Vivos y Cultura",
+    "precio_nacional": "Acceso libre (tours de café desde $10.00)",
+    "precio_extranjero": "Acceso libre (tours de café desde $15.00)",
+    "horario": "Lunes a domingo, 8:00 a. m. - 8:00 p. m.",
+    "ubicacion": "Cordillera Apaneca-Ilamatepec, Ruta de las Flores",
+    "descripcion": "Pueblo pintoresco de clima fresco rodeado de cafetales, calles empedradas, murales coloridos, talleres de telares artesanales y festivales gastronómicos los fines de semana.",
+    "actividades": [
+      "Recorrido por murales y artesanías",
+      "Tours de café de altura",
+      "Visita al Mirador de la Cruz"
+    ],
+    "recomendacion": "Llevar abrigo ligero por la tarde y aprovechar los festivales de sábado y domingo."
+  },
+  {
+    "id": 4,
+    "slug": "joya-de-ceren",
+    "titulo": "Sitio Arqueológico Joya de Cerén",
+    "departamento": "La Libertad",
+    "categoria": "Arqueología e Historia",
+    "precio_nacional": "$1.00",
+    "precio_extranjero": "$5.00",
+    "horario": "Martes a domingo, 9:00 a. m. - 4:00 p. m.",
+    "ubicacion": "Kilómetro 32, carretera hacia San Juan Opico",
+    "descripcion": "Declarado Patrimonio de la Humanidad por la UNESCO. Conocida como la 'Pompeya de América', conserva bajo ceniza volcánica una aldea maya cotidiana del año 600 d. C.",
+    "actividades": [
+      "Recorrido por estructuras prehispánicas",
+      "Visita al museo de sitio",
+      "Charlas históricas guiadas"
+    ],
+    "recomendacion": "Planificar la visita de martes a domingo (permanece cerrado los lunes)."
+  },
+  {
+    "id": 5,
+    "slug": "lago-de-coatepeque",
+    "titulo": "Lago de Coatepeque",
+    "departamento": "Santa Ana",
+    "categoria": "Lagos y Aventura",
+    "precio_nacional": "Acceso a miradores libre (paseos en lancha desde $15.00)",
+    "precio_extranjero": "Acceso a miradores libre (paseos en lancha desde $20.00)",
+    "horario": "Lunes a domingo, 7:00 a. m. - 6:00 p. m.",
+    "ubicacion": "El Congo, Santa Ana",
+    "descripcion": "Lago de origen volcánico rodeado de colinas verdes y restaurantes con muelles privados. En ocasiones presenta un fenómeno natural que tiñe sus aguas de azul turquesa.",
+    "actividades": [
+      "Paseos en lancha y kayak",
+      "Motos acuáticas",
+      "Almuerzo con vista panorámica"
+    ],
+    "recomendacion": "Reservar mesa o muelle con anticipación si visitas en fin de semana."
+  },
+  {
+    "id": 6,
+    "slug": "parque-nacional-el-boqueron",
+    "titulo": "Parque Nacional El Boquerón",
+    "departamento": "San Salvador",
+    "categoria": "Volcanes y Naturaleza",
+    "precio_nacional": "$2.00",
+    "precio_extranjero": "$3.00",
+    "horario": "Lunes a domingo, 8:00 a. m. - 5:00 p. m.",
+    "ubicacion": "Cima del Volcán de San Salvador, a 25 minutos de la capital",
+    "descripcion": "A pocos minutos de San Salvador, alberga el cráter principal del volcán de San Salvador con el pequeño cono 'Boqueroncito' en su interior y senderos rodeados de hortensias.",
+    "actividades": [
+      "Caminata por senderos y miradores",
+      "Café en los restaurantes de la zona",
+      "Observación del cráter principal"
+    ],
+    "recomendacion": "Ideal para ir por la mañana cuando el cráter suele estar más despejado."
+  }
+]
